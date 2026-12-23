@@ -2,14 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>CLOSE — 2D Stealth Game</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="game-shell">
-    <canvas id="gameCanvas" aria-label="CLOSE 2D Stealth Game"></canvas>
-  </main>
+  <div id="game-wrapper">
+    <canvas id="game-canvas"></canvas>
+    <div id="hud-overlay" class="hidden">
+      <div class="hud-top">
+        <div class="hud-pill" id="level-indicator">SECTOR 01</div>
+        <div class="hud-pill" id="objective-indicator">DATA CORES: 0 / 1</div>
+        <div class="hud-pill" id="stealth-indicator">HIDDEN</div>
+      </div>
+      <div class="hud-controls-hint">
+        WASD / Arrows: Move &nbsp;|&nbsp; Shift: Sneak &nbsp;|&nbsp; R: Restart &nbsp;|&nbsp; M: Mute
+      </div>
+    </div>
+  </div>
   <script src="game.js"></script>
 </body>
 </html>
